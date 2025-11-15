@@ -2,9 +2,9 @@
   <img width="450" src="assets/images/screenshot-pagina.jpg">
 </p>
 
-# Wikipédia Morderno
+# wikipedia-moderno
 
-Página web baseada no Wikipédia, esta página apresenta estrutura HTML moderna que simula o site em questão de forma mais moderna e intuitiva. Página desenvolvida com intuito de treinar e executar base HTML estudada em curso.
+Página web baseada no Wikipédia, esta página apresenta estrutura HTML5 moderna que simula o site em questão, de forma intuitiva e atual. Página desenvolvida com intuito de treinar e executar base HTML5 estudada em curso.
 
 ## Tecnologias Utilizadas
 
@@ -34,4 +34,3 @@ Página web baseada no Wikipédia, esta página apresenta estrutura HTML moderna
 ## Licença
 
 ### Uso Educacional e não comercial.
-# wikipedia-moderno
